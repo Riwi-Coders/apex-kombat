@@ -70,7 +70,7 @@ El wireframe presenta la estructura inicial y la distribución de las secciones 
 
 El mockup representa la propuesta visual del sitio, incluyendo colores, tipografía, imágenes y componentes de interfaz.
 
-[Ver mockup de APEX](https://robot-rumble-wireframe.lovable.app)
+[Ver mockup de APEX](https://t800-arena-showdown.lovable.app)
 
 ## Tecnologías
 
